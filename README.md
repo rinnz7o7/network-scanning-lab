@@ -58,3 +58,25 @@ An open port is **not automatically a vulnerability**. Findings require context,
 
 ## Responsible use
 All experiments must be limited to systems I own or have explicit permission to test. Never publish credentials, private keys, password hashes, or identifying information from a lab.
+
+
+---
+
+## 日本語 — プロジェクト概要
+
+このリポジトリは、Nmapを使ったネットワーク調査と脆弱性調査の学習記録です。仮想環境でのUDPポートスキャンやサービスの確認を通して、ネットワークセキュリティの基礎を学びました。
+
+### 学習した内容
+- UDPポートの状態（`open`、`closed`、`open|filtered`）の違い
+- Nmapを使ったサービスの確認
+- 自動スキャンによる脆弱性の検出結果の読み方
+- ファイアウォール、ソフトウェア更新などの基本的な対策
+
+### 実際のスキャン結果から分かったこと
+2026年11月4日のUDPスキャンでは、137/udpと161/udpが`open`、138/udpと500/udpが`open|filtered`と表示されました。また、別の脆弱性スキャンでは、SMBのMS17-010について`VULNERABLE`という結果が記録されました。ただし、自動ツールの結果だけで、すべての脆弱性が実際に悪用可能だと断定することはできません。
+
+### 今後の課題
+スキャン結果の追加確認、ネットワーク構成の記録、セキュリティ対策の比較を進めたいと考えています。
+
+### 注意事項
+この記録は学習目的のものです。スキャンは、自分が所有する機器、または明確な許可を得た機器に限定する必要があります。公開資料では、対象のIPアドレスなどの識別情報を省略しています。
