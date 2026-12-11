@@ -42,12 +42,16 @@ The IPs above are **documentation-only examples** (TEST-NET addresses), not actu
 
 An open port is **not automatically a vulnerability**. Findings require context, service identification, and careful validation.
 
+## Documented scan results
+- [UDP port scan — 2026-11-04](docs/udp-scan-2026-11-04.md): UDP ports 1–1000, observed states, and interpretation.
+- [Vulnerability scan review](docs/vulnerability-scan-review.md): selected Nmap NSE findings, validation limits, and defensive priorities.
+
 ## Documentation
 - [Lab procedure](docs/lab-procedure.md)
 - [Findings template](docs/findings.md)
 
 ## Planned next steps
-- Add verified, sanitized output from my own lab
+- Add sanitized screenshots and further verification of the uploaded scan logs
 - Document the exact network setup and scan options
 - Compare behavior with different firewall rules
 - Add traffic analysis observations when available
